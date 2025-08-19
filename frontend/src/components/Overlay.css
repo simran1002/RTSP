@@ -1,0 +1,60 @@
+.overlay {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.overlay.editing {
+  border: 2px dashed #3498db;
+  cursor: move;
+}
+
+.text-content {
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8);
+  white-space: nowrap;
+  text-align: center;
+  width: 100%;
+}
+
+.overlay-controls {
+  position: absolute;
+  top: -25px;
+  left: 0;
+  background-color: rgba(44, 62, 80, 0.8);
+  color: white;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.overlay-name {
+  font-weight: bold;
+}
+
+.resize-handle {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  bottom: 0;
+  right: 0;
+  background-color: #3498db;
+  cursor: se-resize;
+}
+
+/* React-resizable styles */
+.react-resizable {
+  position: relative;
+}
+
+.react-resizable-handle {
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  bottom: 0;
+  right: 0;
+  background-color: transparent;
+  cursor: se-resize;
+}

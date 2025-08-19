@@ -1,0 +1,157 @@
+.overlay-manager {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.overlay-manager h2 {
+  margin-bottom: 20px;
+  color: var(--primary-color);
+}
+
+.overlay-form-container {
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  margin-bottom: 30px;
+}
+
+.overlay-form-container h3 {
+  margin-bottom: 20px;
+  color: var(--primary-color);
+}
+
+.overlay-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-row {
+  display: flex;
+  gap: 15px;
+}
+
+.form-group {
+  margin-bottom: 0;
+}
+
+.form-group.half {
+  flex: 1;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 500;
+}
+
+.color-input {
+  height: 40px;
+  padding: 0;
+  width: 100px;
+}
+
+.form-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.overlays-list {
+  margin-top: 30px;
+}
+
+.overlays-list h3 {
+  margin-bottom: 20px;
+  color: var(--primary-color);
+}
+
+.no-overlays {
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  color: #6c757d;
+}
+
+.overlay-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.overlay-card {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+}
+
+.overlay-card h4 {
+  margin-bottom: 10px;
+  color: var(--primary-color);
+}
+
+.overlay-preview {
+  background-color: #2c3e50;
+  border-radius: 4px;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 15px;
+  overflow: hidden;
+}
+
+.text-preview {
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8);
+  padding: 10px;
+  text-align: center;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.image-preview {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.image-preview img {
+  max-height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.overlay-details {
+  margin-bottom: 15px;
+  font-size: 0.9rem;
+}
+
+.overlay-details p {
+  margin-bottom: 5px;
+}
+
+.overlay-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: auto;
+}
+
+.btn-sm {
+  padding: 0.25rem 0.5rem;
+  font-size: 0.875rem;
+}
+
+.loading {
+  text-align: center;
+  padding: 20px;
+  color: var(--secondary-color);
+}
